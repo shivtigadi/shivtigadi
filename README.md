@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Junior studying Statistics + Cognitive Science @ University of Michigan 〽️ 
+  <b>Junior studying Statistics + Cognitive Science @ University of Michigan 〽️ </b>
 </p>
 
 * 📈 I love to contribute to sports analytics projects involving modeling, statistical analysis, hypothesis testing, and more.
