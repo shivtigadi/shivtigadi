@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="[YOUR-LINKEDIN-URL](https://www.linkedin.com/in/shivtigadi/)"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/shivtigadi/shivtigadi/blob/main/Shiv-Tigadi-Resume.pdf"><img src="https://img.shields.io/badge/View%20Resume-2E7D32?style=for-the-badge" alt="View Resume"></a>
+  <a href="https://github.com/shivtigadi/shivtigadi/blob/main/Shiv-Resume.pdf"><img src="https://img.shields.io/badge/View%20Resume-2E7D32?style=for-the-badge" alt="View Resume"></a>
   <a href="mailto:stigadi@umich.edu"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
